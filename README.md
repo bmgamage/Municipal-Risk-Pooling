@@ -18,3 +18,18 @@ Data Sources:
 5. Per Capita Impact Indicator and Project Thresholds | FEMA (https://www.fema.gov/assistance/public/tools-resources/per-capita-impact-indicator) | 'data/raw/fema_thresholds_by_fy.csv'
    *Each of the data files above should be saved in a csv format*
    *These data files are too large to be uploaded into the repository, download each one and save them into folders as named above*
+
+
+Methods and Assumptions:
+- Projects denoted as "statewide" are kept but not assigned to a specific county.
+- The threshold analysis excludes COVID-19 biological disaster declarations due to their size.
+- Thresholds prior to 2004 use CPI to estimate.
+- Per-capita tests use 2025 Census county population estimates for each disaster year, so historical results are treated as approximate.
+
+
+Limitations:
+- For an effective risk pooling design, we need more information on the natural disaster recovery projects that haven't been historically funded.
+- Funding obligations and project amounts are still being updated as time passes for more recent disasters.
+- Biological disasters make up a large portion of financial losses, so it is important to understand how this can potentially skew data and should be excluded from analysis in some cases.
+- For the NY Fed data, county losses are estimated as they're allocated from larger areas.
+- A direct comparison of NY Fed and FEMA PA data may be misleading as losses from the Fed are sourced from event reports and estimates not necessarily provided to FEMA. 

@@ -11,7 +11,7 @@ What's in this repository:
 
 
 Data Sources:
-Data|Link|Save As
+Data | Link | Save As
 1. Public Assistance Funded Project Details | OpenFEMA (https://www.fema.gov/openfema-data-page/public-assistance-funded-projects-details-v2) | 'data/raw/PublicAssistanceFundedProjectDetailsData.csv'
 2. Losses from Natural Disasters | Federal Reserve Bank of New York (https://www.newyorkfed.org/research/policy/natural-disaster-losses/#overview) | 'data/raw/lnd_full_clean_2025-12-31.csv'
 3. National Risk Index County Table | FEMA NRI (https://www.fema.gov/flood-maps/products-tools/national-risk-index) | 'data/raw/NRI_Table_counties.csv'
